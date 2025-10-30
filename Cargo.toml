@@ -111,7 +111,7 @@ hyperium = { package = "http", version = "1.3.1" }
 http-body = "1.0.1"
 http-body-util = "0.1.3"
 bytes = "1.10.1"
-wit-bindgen = "0.43.0"
+wit-bindgen = "0.46.0"
 futures = "0.3.28"
 once_cell = "1.18.0"
 thiserror = "2.0.17"
